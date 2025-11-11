@@ -1,0 +1,134 @@
+.container{
+    margin-bottom: 64px;
+}
+
+.menu{
+    position: relative;
+    width: 100%;
+    margin-bottom: 48px;
+}
+
+.box_subtitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subtitle{
+    color: var(--foreground);
+    text-align: center;
+    max-width: 100%;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.borderLine{
+    width: 100%;
+    height: 1px;
+    background-color: var(--border_line_color);
+    margin-top: 52px;
+}
+
+.box{
+    display: flex;
+    gap: 96px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.section_presentation{
+    width: 610px;
+    display: flex;
+    flex-direction: column;
+}
+
+.box_title{
+    font-size: 32px;
+    line-height: 48px;
+    margin-bottom: 16px;
+}
+
+.box_description{
+    font-size: 1.1rem;
+    line-height: 40px;
+    margin-bottom: 32px;
+}
+
+/* Nova seção para os destaques */
+.highlights_section {
+    width: 800px;
+    margin-top: 32px;
+}
+
+.box_title_highlights{
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: var(--foreground);
+}
+
+.highlights{
+    display: flex;
+    gap: 48px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+    .box {
+        gap: 64px;
+    }
+    
+    .section_presentation {
+        width: 500px;
+    }
+    
+    .highlights {
+        gap: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .box {
+        flex-direction: column;
+        gap: 48px;
+        align-items: center;
+    }
+    
+    .section_presentation {
+        width: 100%;
+        max-width: 500px;
+    }
+    
+    .highlights {
+        justify-content: center;
+        gap: 24px;
+    }
+    
+    .box_title {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+    
+    .box_description {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 480px) {
+    .highlights {
+        flex-direction: column;
+        gap: 16px;
+    }
+    
+    .box {
+        gap: 32px;
+    }
+    
+    .box_title {
+        font-size: 24px;
+    }
+}
